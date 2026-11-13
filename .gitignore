@@ -1,0 +1,25 @@
+
+# Virtual environments
+.venv/
+.venv310/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Training outputs
+runs/
+wandb/
+
+# Dataset
+ambulance_dataset/
+
+# IDE settings
+.vscode/
+
+# Model weights
+*.pt
+*.pth
+
+# Logs
+*.log
